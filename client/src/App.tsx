@@ -9,6 +9,7 @@ import Navigation from "./components/sections/Navigation";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import Programs from "./components/sections/Programs";
+import Timeline from "./components/sections/Timeline";
 import Facilities from "./components/sections/Facilities";
 import Contact from "./components/sections/Contact";
 import ScrollIndicator from "./components/ui/scroll-indicator";
@@ -98,6 +99,11 @@ function App() {
         {/* Programs Section */}
         <section id="programs" className="min-h-screen">
           <Programs />
+        </section>
+
+        {/* Timeline Section */}
+        <section id="timeline" className="min-h-screen">
+          <Timeline />
         </section>
 
         {/* Facilities Section */}

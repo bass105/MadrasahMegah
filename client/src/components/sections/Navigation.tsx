@@ -8,6 +8,7 @@ const navItems = [
   { id: "home", label: "Home", href: "#home" },
   { id: "about", label: "Tentang", href: "#about" },
   { id: "programs", label: "Program", href: "#programs" },
+  { id: "timeline", label: "Perjalanan", href: "#timeline" },
   { id: "facilities", label: "Fasilitas", href: "#facilities" },
   { id: "contact", label: "Kontak", href: "#contact" },
 ];
