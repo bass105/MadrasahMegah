@@ -2,7 +2,7 @@
 export function detectWebGL(): boolean {
   try {
     const canvas = document.createElement('canvas');
-    const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+    const gl = (canvas.getContext('webgl') || canvas.getContext('experimental-webgl')) as WebGLRenderingContext | null;
     
     if (gl && typeof gl.getParameter === 'function') {
       console.log('WebGL detected:', {
@@ -25,8 +25,8 @@ export function detectWebGL(): boolean {
 export function detectWebGLPlus(): { webgl2: boolean; extensions: string[] } {
   try {
     const canvas = document.createElement('canvas');
-    const gl2 = canvas.getContext('webgl2');
-    const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+    const gl2 = canvas.getContext('webgl2') as WebGL2RenderingContext | null;
+    const gl = (canvas.getContext('webgl') || canvas.getContext('experimental-webgl')) as WebGLRenderingContext | null;
     
     const extensions: string[] = [];
     if (gl) {
