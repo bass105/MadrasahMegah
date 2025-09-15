@@ -4,6 +4,8 @@ import { OrbitControls, Environment, Float } from "@react-three/drei";
 import * as THREE from "three";
 import IslamicPatterns from "./IslamicPatterns";
 import SchoolBuilding from "./SchoolBuilding";
+import AdvancedParticleSystem from "./AdvancedParticleSystem";
+import EnhancedLighting from "./EnhancedLighting";
 
 export default function Scene() {
   const groupRef = useRef<THREE.Group>(null);
@@ -17,19 +19,14 @@ export default function Scene() {
 
   return (
     <>
-      {/* Lighting */}
-      <ambientLight intensity={0.6} color="#e0f2fe" />
-      <directionalLight
-        position={[10, 10, 5]}
-        intensity={1}
-        color="#ffffff"
-        castShadow
-        shadow-mapSize={[2048, 2048]}
-      />
-      <pointLight position={[-10, -10, -5]} intensity={0.5} color="#81d4fa" />
+      {/* Enhanced Lighting System */}
+      <EnhancedLighting />
 
       {/* Environment */}
       <Environment preset="sunset" />
+
+      {/* Advanced Particle System */}
+      <AdvancedParticleSystem />
 
       {/* Main Scene Group */}
       <group ref={groupRef}>
